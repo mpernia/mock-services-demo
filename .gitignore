@@ -1,0 +1,15 @@
+# Build artifacts
+bin/
+build/
+*.o
+
+# Downloaded library (via configure.sh)
+lib/mock-services/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
